@@ -55,7 +55,7 @@ O projeto foi desenvolvido com foco no aprimoramento dos conhecimentos em desenv
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/SEU_USUARIO/employee-management-system.git
+git clone https://github.com/EriqueDeSouza-ti/employee-management-system.git
 cd employee-management-system
 ```
 
